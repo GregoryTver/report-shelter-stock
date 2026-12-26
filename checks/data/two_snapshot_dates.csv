@@ -1,0 +1,3 @@
+snapshot_date,item_id,item_name,category,zone,unit,quantity,reorder_level,last_movement,storage_bin
+2026-11-24,TD-0001,"Тест: дата среза 24",Тест,dry,шт.,3,5,2026-11-20,T-04-01
+2026-11-25,TD-0002,"Тест: дата среза 25",Тест,dry,шт.,3,5,2026-11-20,T-04-02

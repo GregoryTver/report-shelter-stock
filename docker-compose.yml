@@ -1,0 +1,10 @@
+# Запуск:  docker compose up -d --build   → отчёт на http://localhost:8097
+# (при старте контейнера отчёт генерируется заново из data/stock-check.csv)
+# Остановка: docker compose down
+services:
+  web:
+    build: .
+    container_name: report-shelter-stock
+    ports:
+      - "8097:80"
+    restart: unless-stopped

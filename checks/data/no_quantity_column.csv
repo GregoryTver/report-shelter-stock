@@ -1,0 +1,2 @@
+snapshot_date,item_id,item_name,category,zone,unit,reorder_level,last_movement,storage_bin
+2026-11-24,NQ-0001,"Тест: столбца quantity нет",Тест,dry,шт.,5,2026-11-20,T-03-01

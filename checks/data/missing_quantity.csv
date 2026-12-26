@@ -1,0 +1,3 @@
+snapshot_date,item_id,item_name,category,zone,unit,quantity,reorder_level,last_movement,storage_bin
+2026-11-24,MQ-0001,"Тест: количество пропущено",Тест,dry,шт.,,5,2026-11-20,T-02-01
+2026-11-24,MQ-0002,"Тест: ниже минимума",Тест,dry,шт.,2,5,2026-11-20,T-02-02

@@ -1,0 +1,12 @@
+.git
+.gitignore
+.dockerignore
+docker-compose.yml
+checks/
+screenshots/
+REQUEST.md
+README.md
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
